@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "country": "World",
+    "capital": "No Capital",
+    "population": null,
+    "interesting_fact": "There are 195 countries in the world today, including 193 United Nations member states and 2 observer states."
+  },
+  {
+    "id": 2,
+    "country": "Nepal",
+    "capital": "Kathmandu",
+    "population": 29609623,
+    "interesting_fact": "Nepal is home to Mount Everest, the tallest mountain in the world, standing at 8,848 meters."
+  },
+  {
+    "id": 3,
+    "country": "Egypt",
+    "capital": "Cairo",
+    "population": 104258327,
+    "interesting_fact": "The Pyramids of Giza are one of the Seven Wonders of the Ancient World."
+  },
+  {
+    "id": 4,
+    "country": "Australia",
+    "capital": "Canberra",
+    "population": 25687041,
+    "interesting_fact": "Australia is home to the Great Barrier Reef, the largest coral reef system in the world."
+  },
+  {
+    "id": 5,
+    "country": "Brazil",
+    "capital": "Brasilia",
+    "population": 213993437,
+    "interesting_fact": "Brazil is home to the Amazon Rainforest, the largest tropical rainforest in the world."
+  },
+  {
+    "id": 6,
+    "country": "France",
+    "capital": "Paris",
+    "population": 67407241,
+    "interesting_fact": "The Eiffel Tower in Paris was once the tallest man-made structure in the world."
+  },
+  {
+    "id": 7,
+    "country": "Russia",
+    "capital": "Moscow",
+    "population": 1324216107,
+    "interesting_fact": "Russia is the largest country in the world by area, covering more than 17 million square kilometers."
+  },
+  {
+    "id": 8,
+    "country": "China",
+    "capital": "Beijing",
+    "population": 1444216107,
+    "interesting_fact": "The Great Wall of China is visible from space on rare occasions."
+  }
+]
